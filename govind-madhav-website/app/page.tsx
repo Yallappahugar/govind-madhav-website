@@ -72,7 +72,7 @@ export default function HomePage() {
             Our cow protection programme provides a safe sanctuary for cows who have
             been abandoned, injured, or are otherwise in need of care. We offer:
           </p>
-          <ul className "list-disc list-inside text-green-700 mb-6 space-y-2">
+          <ul className="list-disc list-inside text-green-700 mb-6 space-y-2">
             <li>
               <strong>Nutritious food and fodder:</strong> Daily provision of fresh
               grass, hay, and grain to ensure every cow receives a balanced diet.
@@ -93,13 +93,13 @@ export default function HomePage() {
               safe transport to our sanctuary.
             </li>
           </ul>
-          <div className "grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
             {cowImages.map((img, i) => (
               <img
                 key={i}
                 src={img.src}
                 alt={img.alt}
-                className "w-full h-48 object-rounded-lg rounded-lg"
+                className="w-full h-48 object-cover rounded-lg"
                 loading="lazy"
               />
             ))}
@@ -116,7 +116,7 @@ export default function HomePage() {
             Our old-age support programme provides dignified care for elderly individuals
             who are alone, abandoned, or without family support. We offer:
           </p>
-          <ul className "list-disc list-inside text-green-700 mb-6 space-y-2">
+          <ul className="list-disc list-inside text-green-700 mb-6 space-y-2">
             <li>
               <strong>Food and nutrition:</strong> Daily meals tailored to dietary
               requirements, ensuring proper nutrition for health and well-being.
@@ -134,13 +134,13 @@ export default function HomePage() {
               events, and spiritual programs that promote mental and emotional health.
             </li>
           </ul>
-          <div className "grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
             {elderlyImages.map((img, i) => (
               <img
                 key={i}
                 src={img.src}
                 alt={img.alt}
-                className "w-full h-48 object-rounded-lg rounded-lg"
+                className="w-full h-48 object-cover rounded-lg"
                 loading="lazy"
               />
             ))}
@@ -159,7 +159,7 @@ export default function HomePage() {
             our programmes.
           </p>
           <BtnPrimary
-            onClick=""
+            href="#contact"
             className="mt-4"
           >
             Donate Now →
@@ -183,7 +183,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
               <h3 className="text-xl font-medium text-green-900 mb-3">Legal Status</h3>
-              <ul className "list-disc list-inside text-green-700 space-y-1">
+              <ul className="list-disc list-inside text-green-700 space-y-1">
                 <li>
                   Registered as a Private Company limited by Guarantee under the
                   Companies Act, 2013
@@ -203,7 +203,7 @@ export default function HomePage() {
               <h3 className="text-xl font-medium text-green-900 mb-3">
                 Our Commitment
               </h3>
-              <ul className "list-disc list-inside text-green-700 space-y-1">
+              <ul className="list-disc list-inside text-green-700 space-y-1">
                 <li>
                   Transparent financial reporting and regular updates for donors
                 </li>
@@ -252,7 +252,7 @@ export default function HomePage() {
                 Quick Links
               </h3>
               <nav>
-                <ul className "list-disc list-inside text-green-700 space-y-2">
+                <ul className="list-disc list-inside text-green-700 space-y-2">
                   <li>
                     <a href="#about" className="underline underline-offset-2">
                       About the Foundation

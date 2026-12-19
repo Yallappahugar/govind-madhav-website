@@ -6,7 +6,7 @@ export function Navigation() {
           <span className="text-2xl text-green-900">GOVIND MADHAV</span>
           <span className="text-2xl text-green-700">SEWA</span>
         </a>
-        <ul className "flex gap-6">
+        <ul className="flex gap-6">
           <li>
             <a href="#about" className="text-green-700 hover:text-green-900 transition-colors">
               About

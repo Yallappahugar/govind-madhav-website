@@ -1,4 +1,4 @@
-import { NavLink } from "next/link";
+import { NavLink } from "./ui";
 
 export function Header() {
   return (
@@ -12,7 +12,7 @@ export function Header() {
         </a>
 
         <nav>
-          <ul className "flex gap-8">
+          <ul className="flex gap-8">
             <li>
               <NavLink
                 href="/"
