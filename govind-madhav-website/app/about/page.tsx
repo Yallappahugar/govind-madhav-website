@@ -1,24 +1,9 @@
-import { Header, Nav, NavLink, Footer, LegalInfo } from "@/components";
+import { Header, NavLink, LegalInfo } from "@/components";
 
 export default function AboutPage() {
   return (
     <main>
       <Header />
-
-      <nav>
-        <ul className="flex gap-8 text-green-700">
-          <li>
-            <NavLink href="/" className="hover:text-green-900 transition-colors">
-              Home
-            </NavLink>
-          </li>
-          <li>
-            <NavLink href="/about" className="font-medium">
-              About
-            </NavLink>
-          </li>
-        </ul>
-      </nav>
 
       <section className="section-padding">
         <div className="container-max">
@@ -73,12 +58,21 @@ export default function AboutPage() {
           <LegalInfo />
 
           <p className="mt-8 text-lg text-green-600">
-            If you would like to support our mission, please visit our <a
-              href="/donate"
+            If you would like to support our mission, please visit our{" "}
+            <NavLink
+              href="/#donate"
               className="underline underline-offset-2 hover:text-green-900 transition-colors"
             >
-              Donate page
-            </a> or contact us directly.
+              donation section
+            </NavLink>{" "}
+            or{" "}
+            <NavLink
+              href="/#contact"
+              className="underline underline-offset-2 hover:text-green-900 transition-colors"
+            >
+              contact us directly
+            </NavLink>
+            .
           </p>
         </div>
       </section>

@@ -17,22 +17,41 @@ interface ImageSource {
   credit: string;
 }
 
-// Image sources from verified nonprofit websites
 const cowImages: ImageSource[] = [
   { src: "https://dakshinvrindavan.org/assets/img/herd.jpg", alt: "Group of cows grazing in a sanctuary", credit: "Dakshin Vrindavan Trust" },
   { src: "https://dakshinvrindavan.org/assets/img/cow-feed.jpg", alt: "Person feeding a cow fodder", credit: "Dakshin Vrindavan Trust" },
-  { src: "https://ourcowsanctuary.org/uploads/images/cow.jpg", alt: "Cow standing in a sunny pasture", credit: "Our Cows Sanctuary" },
-  { src: "https://rawatpurasarkargaushala.org/pages/gallery", alt: "Cow shelter with clean sheds", credit: "Rawatpura Gaushala" },
-  { src: "https://saveindiancows.org/surabhivana/", alt: "Desi cattle in a gaushala", credit: "Surabhivana Gaushala" },
+  { src: "/images/cows-grazing.jpg", alt: "Cows and buffaloes grazing in green paddy fields under a cloudy sky", credit: "Samir8609 / Wikimedia Commons (CC0)" },
+  { src: "/images/gaushala-shelter.jpg", alt: "Cows eating from a feeding trough inside a large covered cow shelter", credit: "25 Cents FC / Wikimedia Commons (CC BY 4.0)" },
+  { src: "/images/gaushala-first.jpg", alt: "Painted entrance gate of a gaushala with a mural of the sacred cow", credit: "Harshdaank / Wikimedia Commons (public domain)" },
 ];
 
 const elderlyImages: ImageSource[] = [
-  { src: "https://erakathinuthavi.org/oldage.html", alt: "Elderly couple walking in a care home garden", credit: "Erakathin Uthavi" },
   { src: "https://oldhome.jacobjaved.org/wp-content/uploads/2024/06/Jacob-Javed-Old-age-Home-1.jpg", alt: "Elderly residents sitting together", credit: "Jacob Javed Welfare Foundation" },
-  { src: "https://pushpacharitabletrust.org/", alt: "Elders eating together at a long table", credit: "Pushpa Charitable Trust" },
   { src: "https://bababhaskarpawarvrudhashram.org/uploads/images/2026/11/entrance-signboard-ac37160935.webp", alt: "Entrance of an old age ashram", credit: "Baba Bhaskar Pawar Vrudhashram Trust" },
-  { src: "https://wecanwewillfdn.org/project-old-age-home.html", alt: "Elders participating in an activity", credit: "We Can We Will Foundation" },
+  { src: "/images/elder-woman-1.jpg", alt: "Three elderly women in white shawls sitting together indoors", credit: "পাপৰি বৰা / Wikimedia Commons (CC BY-SA 4.0)" },
+  { src: "/images/elder-woman-2.jpg", alt: "Three elderly women smiling and resting against a brick wall", credit: "পাপৰি বৰা / Wikimedia Commons (CC BY-SA 4.0)" },
+  { src: "/images/elder-woman-3.jpg", alt: "Portrait of an elderly woman in a headscarf and shawl leaning on a wall", credit: "Adam Jones / Wikimedia Commons (CC BY-SA 2.0)" },
 ];
+
+function Gallery({ images }: { images: ImageSource[] }) {
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+      {images.map((img) => (
+        <figure key={img.src}>
+          <img
+            src={img.src}
+            alt={img.alt}
+            className="w-full h-48 object-cover rounded-lg"
+            loading="lazy"
+          />
+          <figcaption className="mt-1 text-sm text-green-600">
+            Photo: {img.credit}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
 
 export default function HomePage() {
   return (
@@ -93,17 +112,7 @@ export default function HomePage() {
               safe transport to our sanctuary.
             </li>
           </ul>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-            {cowImages.map((img, i) => (
-              <img
-                key={i}
-                src={img.src}
-                alt={img.alt}
-                className="w-full h-48 object-cover rounded-lg"
-                loading="lazy"
-              />
-            ))}
-          </div>
+          <Gallery images={cowImages} />
         </div>
       </Section>
 
@@ -134,17 +143,7 @@ export default function HomePage() {
               events, and spiritual programs that promote mental and emotional health.
             </li>
           </ul>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-            {elderlyImages.map((img, i) => (
-              <img
-                key={i}
-                src={img.src}
-                alt={img.alt}
-                className="w-full h-48 object-cover rounded-lg"
-                loading="lazy"
-              />
-            ))}
-          </div>
+          <Gallery images={elderlyImages} />
         </div>
       </Section>
 

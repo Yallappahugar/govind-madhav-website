@@ -1,24 +1,9 @@
-import { Header, Nav, NavLink, Footer } from "@/components";
+import { Header, NavLink } from "@/components";
 
 export default function ElderlySupportPage() {
   return (
     <main>
       <Header />
-
-      <nav>
-        <ul className="flex gap-8 text-green-700">
-          <li>
-            <NavLink href="/" className="hover:text-green-900 transition-colors">
-              Home
-            </NavLink>
-          </li>
-          <li>
-            <NavLink href="/elderly-support" className="font-medium">
-              Elderly Support
-            </NavLink>
-          </li>
-        </ul>
-      </nav>
 
       <section id="elderly-support" className="section-padding bg-white">
         <div className="container-max">
@@ -84,9 +69,11 @@ export default function ElderlySupportPage() {
           </div>
 
           <p className="mt-8 text-lg text-green-600">
-            Your generosity makes a difference in the lives of vulnerable seniors.
-            <a href="/donate" className="underline underline-offset-2 hover:text-green-900 transition-colors">
-              Donate now</a> to support our elderly care programme.
+            Your generosity makes a difference in the lives of vulnerable seniors.{" "}
+            <NavLink href="/#donate" className="underline underline-offset-2 hover:text-green-900 transition-colors">
+              Donate now
+            </NavLink>{" "}
+            to support our elderly care programme.
           </p>
         </div>
       </section>

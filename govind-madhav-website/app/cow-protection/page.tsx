@@ -1,24 +1,9 @@
-import { Header, Nav, NavLink, Footer } from "@/components";
+import { Header, NavLink } from "@/components";
 
 export default function CowProtectionPage() {
   return (
     <main>
       <Header />
-
-      <nav>
-        <ul className="flex gap-8 text-green-700">
-          <li>
-            <NavLink href="/" className="hover:text-green-900 transition-colors">
-              Home
-            </NavLink>
-          </li>
-          <li>
-            <NavLink href="/cow-protection" className="font-medium">
-              Cow Protection
-            </NavLink>
-          </li>
-        </ul>
-      </nav>
 
       <section id="cow-protection" className="section-padding bg-green-50">
         <div className="container-max">
@@ -85,11 +70,13 @@ export default function CowProtectionPage() {
           </div>
 
           <p className="mt-8 text-lg text-green-600">
-            Your support helps us continue this vital work. <a
-              href="/donate"
+            Your support helps us continue this vital work. <NavLink
+              href="/#donate"
               className="underline underline-offset-2 hover:text-green-900 transition-colors"
             >
-              Donate now</a> to support our cow protection programme.
+              Donate now
+            </NavLink>{" "}
+            to support our cow protection programme.
           </p>
         </div>
       </section>
