@@ -9,17 +9,19 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.425.0",
     "next": "14.2.4",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.425.0"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "typescript": "^5.5.2",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "autoprefixer": "^10.4.16",
     "eslint": "^8.57.0",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "autoprefixer": "^10.4.16"
+    "typescript": "^5.5.2"
   }
 }

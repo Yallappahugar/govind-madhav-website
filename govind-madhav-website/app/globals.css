@@ -1,5 +1,6 @@
-/*! tailwindcss */
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 /* Custom styles for the foundation website */
 :root {

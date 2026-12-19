@@ -2,7 +2,7 @@ export function LegalInfo() {
   return (
     <div>
       <h3 className="text-xl font-medium text-green-900 mb-3">Registration Details</h3>
-      <ul className "list-disc list-inside text-green-700 space-y-1">
+      <ul className="list-disc list-inside text-green-700 space-y-1">
         <li>
           Registered as a Private Company limited by Guarantee under the Companies
           Act, 2013

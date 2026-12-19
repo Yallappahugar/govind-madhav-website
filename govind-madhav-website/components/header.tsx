@@ -1,4 +1,4 @@
-import { NavLink } from "next/link";
+import Link from "next/link";
 
 export function Header() {
   return (
@@ -12,54 +12,54 @@ export function Header() {
         </a>
 
         <nav>
-          <ul className "flex gap-8">
+          <ul className="flex gap-8">
             <li>
-              <NavLink
+              <Link
                 href="/"
                 className="text-green-700 hover:text-green-900 font-medium transition-colors text-base"
               >
                 Home
-              </NavLink>
+              </Link>
             </li>
             <li>
-              <NavLink
+              <Link
                 href="#about"
                 className="text-green-700 hover:text-green-900 font-medium transition-colors text-base"
               >
                 About
-              </NavLink>
+              </Link>
             </li>
             <li>
-              <NavLink
+              <Link
                 href="#cow-protection"
                 className="text-green-700 hover:text-green-900 font-medium transition-colors text-base"
               >
                 Cow Protection
-              </NavLink>
+              </Link>
             </li>
             <li>
-              <NavLink
+              <Link
                 href="#elderly-support"
                 className="text-green-700 hover:text-green-900 font-medium transition-colors text-base"
               >
                 Elderly Support
-              </NavLink>
+              </Link>
             </li>
             <li>
-              <NavLink
+              <Link
                 href="#donate"
                 className="text-green-700 hover:text-green-900 font-medium transition-colors text-base"
               >
                 Donate
-              </NavLink>
+              </Link>
             </li>
             <li>
-              <NavLink
+              <Link
                 href="#contact"
                 className="text-green-700 hover:text-green-900 font-medium transition-colors text-base"
               >
                 Contact
-              </NavLink>
+              </Link>
             </li>
           </ul>
         </nav>
